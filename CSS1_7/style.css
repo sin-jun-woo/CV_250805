@@ -1,0 +1,21 @@
+/* 태그 선택자(p)를 사용하여 HTML의 모든 <p> 태그에 스타일을 적용합니다. */
+p {
+  /* font-weight는 글자의 굵기를 조절합니다. */
+  /* 400이 보통(normal), 700이 굵게(bold)이며, 500은 중간 굵기(medium)에 해당합니다. */
+  font-weight: 500;
+}
+
+/* ID 선택자(#)를 사용하여 id가 "normal-to-italic"인 특정 요소를 선택합니다. */
+#normal-to-italic {
+  /* font-style은 글자의 스타일(기울임)을 설정합니다. */
+  /* 'italic'은 폰트 디자이너가 직접 디자인한 이탤릭체 글꼴을 사용합니다. */
+  /* 글꼴에 이탤릭체가 없으면, 브라우저가 'oblique'처럼 인위적으로 기울일 수 있습니다. */
+  font-style: italic;
+}
+
+/* ID 선택자(#)를 사용하여 id가 "normal-to-oblique"인 특정 요소를 선택합니다. */
+#normal-to-oblique {
+  /* 'oblique'는 원래 글자를 기계적으로 기울인 형태입니다. */
+  /* 폰트에 별도의 이탤릭체가 없을 때 주로 사용됩니다. */
+  font-style: oblique;
+}

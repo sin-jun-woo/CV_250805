@@ -1,0 +1,16 @@
+/* @import는 다른 스타일 시트의 규칙을 가져오는 CSS 기능입니다. */
+/* 여기서는 Google Fonts 서버에 있는 'Single Day'라는 웹 폰트를 불러옵니다. */
+/* 'display=swap'은 웹 폰트가 로딩되기 전까지는 기본 폰트로 텍스트를 보여주고, */
+/* 로딩이 완료되면 웹 폰트로 전환하여 사용자 경험을 향상시키는 옵션입니다. */
+@import url("https://fonts.googleapis.com/css2?family=Single+Day&display=swap");
+
+/* ID 선택자(#)는 HTML 문서 내에서 고유한 id 속성을 가진 요소를 선택합니다. */
+/* 여기서는 index.html 파일의 <p id="diary-title"> 요소를 가리킵니다. */
+#diary-title {
+  /* font-size 속성을 사용하여 글자 크기를 24픽셀로 설정합니다. */
+  font-size: 24px;
+
+  /* font-family 속성을 사용하여 글꼴을 설정합니다. */
+  /* 위에서 @import로 불러온 'Single Day' 폰트를 이 요소에 적용합니다. */
+  font-family: "Single Day";
+}
